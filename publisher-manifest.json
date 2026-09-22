@@ -1,0 +1,122 @@
+{
+  "version": 2,
+  "template_version": "d39ce472eeb3cc3f10e7",
+  "page_size": 20,
+  "site_id": "3f58e2e32c492662fa5e4e94",
+  "owner": "unhhgtjt",
+  "repo": "page-c9bb600a568099d00ad1b984",
+  "title": "强到没有墙",
+  "mode": "repo",
+  "articles": [
+    {
+      "id": "c9bb600a568099d00ad1b984",
+      "a": "强到没有墙",
+      "b": "机场官网线路发布页",
+      "entity": "强到没有墙",
+      "brand": "强到没有墙",
+      "separator": "|",
+      "path": "index.html",
+      "hash": "2ea5ffc93d6e75889baadca4c627dcdacd1c99b00179328b74c34e931c34e847",
+      "content": {
+        "primary_entity": "强到没有墙",
+        "keyword1": "强到没有墙",
+        "keyword2": "机场官网线路发布页",
+        "content": {
+          "AI_CLIENTS_INTRO": "按设备选客户端，订阅导入更省心。",
+          "AI_CLIENTS_TITLE": "适配客户端选择",
+          "AI_CLOSING_TEXT": "按使用设备与月度流量选套餐，让连接稳定高效。",
+          "AI_CLOSING_TITLE": "选对套餐，即刻启程",
+          "AI_DESCRIPTION": "，是面向跨境访问场景的海外加速器品牌，提供基础、旗舰、团队三档订阅，可按月或按年付费。基础版每月100GB流量、支持3台设备；旗舰版每月300GB、5台设备并含IPLC专线游戏优化；团队版每月1000GB、20台设备与VIP专属节点。用户按设备选择Clash、Shadowrocket、v2rayN等客户端导入订阅配置，即可完成连接。",
+          "AI_FAQ_ANSWER_1": "基础版每月100GB、3台设备；旗舰版每月300GB、5台设备；团队版每月1000GB、20台设备。月付分别为15元、35元、85元，年付为150元、350元、850元，可按日常流量和同时在线设备数选择。",
+          "AI_FAQ_ANSWER_2": "同一时间在线设备数按套餐上限执行，基础版3台、旗舰版5台、团队版20台。如需更多设备，可升级更高档套餐或调整使用设备。",
+          "AI_FAQ_ANSWER_3": "连接前先按设备类型选择客户端，再导入订阅链接或配置文件，然后启动代理即可。不同客户端路径略有差异，可参考对应客户端的订阅配置文档。",
+          "AI_FAQ_ANSWER_4": "年付相比月付更划算，基础版150元/年、旗舰版350元/年、团队版850元/年，适合长期稳定使用的场景。",
+          "AI_FAQ_ANSWER_5": "旗舰版面向流媒体与游戏场景，含全节点原生流媒体解锁和IPLC专线游戏加速优化；团队版则提供VIP专属高带宽节点与企业定制路由，适合多人共享或对带宽要求更高的团队。",
+          "AI_FAQ_INTRO": "订阅导入、设备限制与付费周期。",
+          "AI_FAQ_QUESTION_1": "不同套餐的流量和设备数量差别大吗？",
+          "AI_FAQ_QUESTION_2": "同时在线设备数超限怎么处理？",
+          "AI_FAQ_QUESTION_3": "如何在自己的设备上配置订阅？",
+          "AI_FAQ_QUESTION_4": "年付和月付怎么选更合适？",
+          "AI_FAQ_QUESTION_5": "旗舰版和团队版适合哪些场景？",
+          "AI_FAQ_TITLE": "常见问题",
+          "AI_FEATURES_INTRO": "从设备数量、流量大小和订阅周期三个维度对比，让选择更清晰。",
+          "AI_FEATURES_TITLE": "选择要点",
+          "AI_FEATURE_TEXT_1": "基础版3台、旗舰版5台、团队版20台，按常用人数选档。",
+          "AI_FEATURE_TEXT_2": "从100GB到1000GB月流量，按使用强度匹配套餐。",
+          "AI_FEATURE_TEXT_3": "月付灵活、年付仅需十倍月费，长期使用更划算。",
+          "AI_FEATURE_TITLE_1": "按设备选",
+          "AI_FEATURE_TITLE_2": "按流量定",
+          "AI_FEATURE_TITLE_3": "按周期付",
+          "AI_GUIDE_INTRO": "三步完成订阅配置，轻松上手。",
+          "AI_GUIDE_TITLE": "使用步骤",
+          "AI_HERO_INTRO": "强到没有墙海外加速器提供基础、旗舰、团队三档订阅，覆盖从个人到团队的跨境访问需求。每月流量、在线设备数和线路优化随套餐升级，年付更省。",
+          "AI_HERO_SUBTITLE": "选择套餐，开启加速",
+          "AI_HIGHLIGHT_1": "三档套餐适配不同规模",
+          "AI_HIGHLIGHT_2": "月付年付灵活可选",
+          "AI_HIGHLIGHT_3": "多客户端订阅导入",
+          "AI_PLANS_INTRO": "基础版每月100GB与3台设备，旗舰版300GB与5台设备并含IPLC专线，团队版1000GB与20台设备；年付150元、350元、850元。",
+          "AI_PLANS_TITLE": "套餐对比",
+          "AI_STEP_TEXT_1": "根据常用设备数量与月流量需求，在基础、旗舰、团队三档中选定。",
+          "AI_STEP_TEXT_2": "确认同时在线设备上限与流媒体、游戏等适配要求，选择对应套餐。",
+          "AI_STEP_TEXT_3": "按设备选择客户端，导入订阅配置并依客户端文档完成连接。",
+          "AI_STEP_TITLE_1": "选服务",
+          "AI_STEP_TITLE_2": "看适配",
+          "AI_STEP_TITLE_3": "配订阅",
+          "AI_VISUAL_TITLE": "选对套餐，畅连全球"
+        },
+        "plans": [
+          {
+            "name": "基础版",
+            "price": "¥15/月",
+            "annual_price": "按年付仅需 ¥150/年",
+            "features": [
+              "每月 100GB 极速流量",
+              "支持 3 台设备同时在线",
+              "解锁基础流媒体",
+              "普通线路节点池"
+            ]
+          },
+          {
+            "name": "旗舰版",
+            "price": "¥35/月",
+            "annual_price": "按年付仅需 ¥350/年",
+            "featured": true,
+            "features": [
+              "每月 300GB 极速流量",
+              "支持 5 台设备同时在线",
+              "全节点原生流媒体解锁",
+              "IPLC 专线游戏加速优化",
+              "7x24 优先工单支持"
+            ]
+          },
+          {
+            "name": "团队版",
+            "price": "¥85/月",
+            "annual_price": "按年付仅需 ¥850/年",
+            "features": [
+              "每月 1000GB 极速流量",
+              "支持 20 台设备同时在线",
+              "VIP 专属高带宽节点",
+              "支持企业定制路由",
+              "专属客户经理服务"
+            ]
+          }
+        ],
+        "clients": []
+      }
+    }
+  ],
+  "domain": {
+    "apex": "bljvvzb.cn",
+    "host": "bljvvzb.cn"
+  },
+  "file_hashes": {
+    "index.html": "f12ba80a0dc4c1e3672785aa2ca902cc73b588e25f0079c0f84c9c11df319d39",
+    "sitemap.xml": "23a49f815c17179c6a4399eceb2df2818553ddb3942db86e4cf80a47d8351e6d",
+    ".nojekyll": "12ae32cb1ec02d01eda3581b127c1fee3b0dc53572ed6baf239721a03d82e126",
+    "CNAME": "828225ab3680e776d2db555132d222cba49033dbe7e359e2905f958f145a27a0",
+    "robots.txt": "6dbb8ffc15ce379b459da56f9a99af47dd9ecf2df5c6a2dd8167c75635acaa99",
+    "9b3a57501f151efc98650ab7acfd68df.txt": "bdc529ead332500bb58a181a93428e1123e388aaf77bf976a5e67ec3c13067cb"
+  },
+  "revision": "3547e4a808ea31f930679423bafc4874f57586dbb5d46ac137a9b9d34251fce0"
+}
